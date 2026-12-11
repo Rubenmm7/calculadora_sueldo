@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
 const STORAGE_KEY = "cookie-consent";
+const CONSENT_EVENT = "numeros-claritos:cookie-consent";
 
 export type CookieConsent = "accepted" | "rejected";
 
@@ -24,7 +25,12 @@ export default function CookieBanner() {
   const bannerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const saved = window.localStorage.getItem(STORAGE_KEY);
+    let saved: string | null = null;
+    try {
+      saved = window.localStorage.getItem(STORAGE_KEY);
+    } catch {
+      return;
+    }
     if (saved !== "accepted" && saved !== "rejected") return;
 
     applyConsent(saved);
@@ -55,8 +61,13 @@ export default function CookieBanner() {
   }, [isVisible]);
 
   function save(value: CookieConsent) {
-    window.localStorage.setItem(STORAGE_KEY, value);
+    try {
+      window.localStorage.setItem(STORAGE_KEY, value);
+    } catch {
+      // Si el almacenamiento está bloqueado, no se cargan servicios opcionales.
+    }
     applyConsent(value);
+    window.dispatchEvent(new Event(CONSENT_EVENT));
     setIsVisible(false);
   }
 
@@ -82,11 +93,9 @@ export default function CookieBanner() {
           id="cookie-desc"
           className="text-sm text-zinc-700 dark:text-zinc-300"
         >
-          Usamos cookies propias necesarias para el funcionamiento del sitio y,
-          si lo aceptas, cookies de proveedores de terceros como{" "}
-          <strong>Google AdSense</strong> para servir anuncios basados en tus
-          visitas previas a este y otros sitios web. Puedes aceptarlas,
-          rechazarlas o consultar la{" "}
+          Usamos almacenamiento local necesario y, si lo aceptas, Google
+          Analytics para obtener estadisticas de uso. Puedes aceptar o rechazar
+          las cookies opcionales y consultar la{" "}
           <Link href="/cookies" className="inline-flex min-h-[44px] items-center underline">
             Política de Cookies
           </Link>

@@ -986,4 +986,157 @@ export const posts: Post[] = [
       "pago-aplazado-bnpl-tarjeta-coste-real",
     ],
   },
+  {
+    slug: "elecciones-29n-2026-vivienda-que-puede-cambiar",
+    title: "Elecciones del 29N: qué puede cambiar en vivienda en España",
+    seoTitle: "29N y vivienda: propuestas del PP y qué falta por decidir",
+    seoDescription:
+      "Repasamos las propuestas de vivienda del PP tras el 29N y qué depende aún de pactos, leyes y su aplicación en cada comunidad autónoma.",
+    excerpt:
+      "El PP ganó las elecciones del 29N y negocia con Vox. Estas son sus principales propuestas de vivienda y lo que todavía no puede darse por hecho.",
+    description:
+      "Guía informativa sobre el resultado electoral, la negociación para formar Gobierno y las medidas de vivienda anunciadas por PP y Vox.",
+    category: "Vivienda y actualidad",
+    publishedAt: "2026-12-11",
+    readingTime: "5 min de lectura",
+    toc: [
+      { id: "situacion", label: "Qué ha pasado tras el 29N" },
+      { id: "propuestas", label: "Qué propone el PP en vivienda" },
+      { id: "impacto", label: "Qué podría notar quien alquila o compra" },
+      { id: "pendiente", label: "Qué falta para que cambie" },
+    ],
+    sections: [
+      {
+        id: "situacion",
+        heading: "El resultado abre una negociación, no cambia las reglas de un día para otro",
+        content: [
+          "En las elecciones generales del 29 de noviembre de 2026, el PP obtuvo 132 escaños y Vox 52. La suma supera la mayoría absoluta del Congreso, pero el resultado por sí solo no convierte las propuestas electorales en leyes.",
+          "A 11 de diciembre, PP y Vox han mantenido contactos y negocian la formación del Gobierno. Todavía deben acordar un programa y completar la investidura. Por eso conviene hablar de medidas anunciadas y posibles, no de cambios ya vigentes.",
+        ],
+      },
+      {
+        id: "propuestas",
+        heading: "Las medidas de vivienda que ha planteado el PP",
+        content: [
+          "El programa del PP incluye construir un millón de viviendas, acelerar la disponibilidad de suelo y los permisos, y derogar la Ley de Vivienda de 2023. También plantea reducir del 10 % al 4 % el IVA de la primera vivienda nueva para menores de 40 años. Son compromisos programáticos: el resultado dependería de cómo se redacten y aprueben las normas, de los presupuestos y de la ejecución por las distintas administraciones.",
+          "Vox también prioriza aumentar la oferta y modificar la normativa de vivienda. La negociación entre ambos partidos determinará qué medidas entran en un eventual acuerdo y con qué calendario. Sus posiciones no son automáticamente un programa de Gobierno compartido.",
+        ],
+      },
+      {
+        id: "impacto",
+        heading: "Qué podría significar para inquilinos y compradores",
+        content: [
+          "Si se aprobara la rebaja del IVA anunciada, podría reducir el impuesto de compra para el grupo definido en la medida; no reduciría por sí sola el precio de todas las viviendas ni se aplicaría a los alquileres. El efecto final dependería de los requisitos, el tipo de inmueble y de cómo evolucionen los precios.",
+          "Construir más viviendas puede ampliar la oferta con el tiempo, pero no garantiza una bajada inmediata de los alquileres. Importan la ubicación, el ritmo de construcción, el tipo de vivienda y el acceso a servicios y transporte. La derogación de la Ley de Vivienda también requeriría una decisión legislativa y podría afectar de manera distinta a cada zona.",
+        ],
+      },
+      {
+        id: "pendiente",
+        heading: "Qué conviene vigilar ahora",
+        content: [
+          "Las señales concretas serán el acuerdo de investidura, la composición del Gobierno, los proyectos de ley y sus votaciones, y las partidas presupuestarias para vivienda. Hasta que se publiquen textos aprobados, no es posible calcular con seguridad el efecto sobre un alquiler, una hipoteca o una compraventa concreta.",
+          "Para una decisión de vivienda, comprueba siempre la normativa vigente en tu comunidad y municipio. Este resumen explica propuestas políticas y no sustituye una revisión legal o financiera de una operación concreta.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        title: "Resultados del 29N: PP, PSOE y Vox",
+        publisher: "RTVE Noticias",
+        url: "https://www.rtve.es/noticias/20261129/elecciones-2026-ultimo-escano-resultados/17321471.shtml",
+      },
+      {
+        title: "Qué une y qué separa a PP y Vox para formar Gobierno",
+        publisher: "RTVE Noticias",
+        url: "https://www.rtve.es/noticias/20261207/vivienda-inmigracion-cambio-climatico-une-separa-a-pp-vox-para-formar-gobierno/17344405.shtml",
+      },
+      {
+        title: "Propuestas de vivienda de los partidos para el 29N",
+        publisher: "RTVE Noticias",
+        url: "https://www.rtve.es/noticias/20261123/29n-vivienda-centro-campana-electoral-propuestas-partidos/17324085.shtml",
+      },
+    ],
+    relatedSlugs: [
+      "vivienda-2026-hipoteca-precio-presupuesto-espana",
+      "pago-aplazado-bnpl-tarjeta-coste-real",
+      "como-leer-una-nomina-en-espana-guia-explicativa-paso-a-paso",
+    ],
+  },
+  {
+    slug: "elecciones-29n-2026-sueldo-neto-irpf-que-puede-cambiar",
+    title: "Elecciones del 29N: qué puede cambiar en tu sueldo neto e IRPF",
+    seoTitle: "29N y nómina: propuestas del PP sobre IRPF y salarios",
+    seoDescription:
+      "Qué propone el PP para el IRPF, el salario mínimo y los trabajadores jóvenes, y por qué todavía no se puede traducir en una nómina nueva.",
+    excerpt:
+      "Una rebaja fiscal puede cambiar el neto, pero no equivale a una subida salarial. Repasamos las propuestas del PP y los pasos pendientes tras el 29N.",
+    description:
+      "Resumen de las propuestas electorales del PP que podrían afectar a la nómina, con atención a lo que está anunciado y lo que aún requiere acuerdos y aprobación.",
+    category: "Nóminas y actualidad",
+    publishedAt: "2026-12-11",
+    readingTime: "5 min de lectura",
+    toc: [
+      { id: "resultado", label: "Resultado y formación de Gobierno" },
+      { id: "irpf", label: "Propuestas sobre IRPF" },
+      { id: "salarios", label: "Salario mínimo y sueldos" },
+      { id: "cuando", label: "Cuándo podría notarse" },
+    ],
+    sections: [
+      {
+        id: "resultado",
+        heading: "El cambio político aún no es un cambio en la nómina",
+        content: [
+          "El PP fue la lista más votada en las elecciones generales del 29N y obtuvo 132 diputados. Vox consiguió 52 escaños; ambos partidos negocian la formación del Gobierno. El resultado parlamentario abre la posibilidad de un cambio de políticas, pero las medidas del programa aún no son normas en vigor.",
+          "La nómina depende de reglas estatales, cotizaciones, circunstancias personales y normativa autonómica. Una propuesta electoral no permite afirmar hoy que una persona cobrará una cantidad concreta más el próximo mes.",
+        ],
+      },
+      {
+        id: "irpf",
+        heading: "Qué ha propuesto el PP sobre el IRPF",
+        content: [
+          "El programa del PP plantea reducir el IRPF de rentas medias y bajas, elevar mínimos personales y familiares y establecer que quien cobre el salario mínimo no pague IRPF. También propone una rebaja progresiva durante los primeros años de tributación para jóvenes de 18 a 35 años.",
+          "Una menor retención puede aumentar el neto mensual, pero la retención es un anticipo del impuesto anual: el resultado final depende de la declaración y de la situación fiscal. Para estimar el efecto real harían falta los tramos, límites y fechas concretos de una ley aprobada.",
+        ],
+      },
+      {
+        id: "salarios",
+        heading: "Una rebaja fiscal no es lo mismo que una subida de sueldo",
+        content: [
+          "El programa popular propone que el salario mínimo se actualice mediante diálogo social y que quienes lo perciban queden exentos de IRPF. Eso afecta a la tributación prevista, pero no fija por sí mismo una subida general del salario bruto ni determina cuánto acordarán empresas y trabajadores en convenios.",
+          "La evolución del salario bruto también depende del SMI que se apruebe, de los convenios colectivos, de la productividad y de los acuerdos de cada sector. Por eso, para comparar ofertas de trabajo conviene mirar el bruto anual, el número de pagas y los conceptos salariales, además del neto estimado.",
+        ],
+      },
+      {
+        id: "cuando",
+        heading: "Qué tiene que ocurrir antes de ver un cambio",
+        content: [
+          "Primero debe cerrarse la investidura y conocerse el acuerdo de Gobierno. Después, una reforma fiscal tendría que aprobarse y publicarse, con sus umbrales, calendario y reglas transitorias. Los cambios del SMI siguen además su propio proceso de diálogo y aprobación.",
+          "Hasta entonces, usa la calculadora como una estimación con los parámetros actuales y consulta una nómina real cuando se publiquen cambios oficiales. No conviene ajustar un presupuesto familiar contando de antemano con una rebaja fiscal que aún no está aprobada.",
+        ],
+      },
+    ],
+    sources: [
+      {
+        title: "Programa electoral del PP: resultados y propuestas para el 29N",
+        publisher: "RTVE Noticias",
+        url: "https://www.rtve.es/noticias/20261110/programa-pp-elecciones-generales-2026/17307361.shtml",
+      },
+      {
+        title: "Propuestas económicas del 29N: empleo, SMI e impuestos",
+        publisher: "Europa Press",
+        url: "https://www.europapress.es/economia/macroeconomia-00338/noticia-propuestas-economicas-29n-propone-cada-partido-vivienda-impuestos-pensiones-empleo-energia-turismo-20261128085954.html",
+      },
+      {
+        title: "PP y Vox reconocen contactos para negociar la investidura",
+        publisher: "RTVE Noticias",
+        url: "https://www.rtve.es/noticias/20261202/pp-vox-reconocen-contactos-apelan-discrecion-negociacion-tenemos-buscar-formula/17340446.shtml",
+      },
+    ],
+    relatedSlugs: [
+      "como-leer-una-nomina-en-espana-guia-explicativa-paso-a-paso",
+      "retenciones-de-irpf-en-2026-tabla-de-tramos-y-como-te-afectan",
+      "diferencia-entre-12-y-14-pagas-cual-te-conviene-mas",
+    ],
+    cta: { label: "Calcular mi sueldo neto", href: "/" },
+  },
 ];

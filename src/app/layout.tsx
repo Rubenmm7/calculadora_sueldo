@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { GoogleAnalytics } from "@next/third-parties/google";
 import { Geist, Geist_Mono } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import CookieBanner from "@/components/CookieBanner";
 import Footer from "@/components/Footer";
 import AccessibilityControls from "@/components/AccessibilityControls";
+import ConsentGoogleAnalytics from "@/components/ConsentGoogleAnalytics";
 import "./globals.css";
 
 const siteUrl = "https://numerosclaritos.com";
@@ -87,7 +87,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CookieBanner />
         <AccessibilityControls />
       </body>
-      <GoogleAnalytics gaId="G-G65LRV4G7W" />
+      <ConsentGoogleAnalytics gaId="G-G65LRV4G7W" />
     </html>
   );
 }

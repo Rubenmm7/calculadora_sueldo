@@ -35,22 +35,18 @@ export default function PrivacidadPage() {
         responderte.
       </p>
       <h2 className="pt-2 text-base font-semibold text-zinc-900 dark:text-zinc-100">
-        Cookies y proveedores de terceros (Google AdSense)
+        Cookies y proveedores de terceros
       </h2>
       <p>
-        Este sitio puede utilizar cookies propias necesarias y cookies de
-        proveedores de terceros, en particular <strong>Google AdSense</strong>,
-        para servir anuncios basados en las visitas previas del usuario a este
-        sitio y a otros sitios web. Google y sus socios pueden recoger o recibir
-        información del dispositivo, el navegador y la actividad de navegación
-        para personalizar anuncios, medir su rendimiento y limitar la
-        repetición de creatividades.
+        Este sitio carga Google Analytics solo si aceptas las cookies
+        opcionales, para obtener estadisticas de uso. El calculo del sueldo se
+        realiza en tu navegador y sus datos no se envian a nuestro servidor.
+        Actualmente no se cargan etiquetas de Google AdSense.
       </p>
       <p>
-        Estas cookies de publicidad no se activan hasta que prestas tu
-        consentimiento en el banner. Puedes aceptarlas o rechazarlas, y
-        modificar tu elección borrando los datos del sitio en el navegador. Más
-        detalle en la{" "}
+        Puedes aceptar o rechazar las cookies opcionales desde el banner. Si
+        rechazas, Analytics no se carga. Para volver a elegir, borra los datos
+        locales de este sitio en tu navegador. Mas detalle en la
         <Link href="/cookies" className="underline">
           Política de Cookies
         </Link>

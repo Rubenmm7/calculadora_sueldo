@@ -33,22 +33,23 @@ export default function CookiesPage() {
           consentimiento adicional.
         </li>
         <li>
-          <strong>Publicitarias de terceros (Google AdSense):</strong> si
-          aceptas, Google y sus socios pueden usar cookies para servir anuncios
-          basados en tus visitas previas a este sitio y a otros sitios web,
-          personalizar publicidad, medir campañas y limitar la repetición de
-          anuncios.
+          <strong>Anal&#237;ticas (Google Analytics):</strong> solo se carga si
+          aceptas las cookies opcionales. Google puede tratar datos de uso del
+          sitio para elaborar estad&#237;sticas de audiencia.
+        </li>
+        <li>
+          <strong>Publicidad (Google AdSense):</strong> actualmente este sitio
+          no carga etiquetas de AdSense.
         </li>
       </ul>
       <h2 className="pt-2 text-base font-semibold text-zinc-900 dark:text-zinc-100">
         Consentimiento
       </h2>
       <p>
-        Al entrar en el sitio verás un banner. Puedes aceptar o rechazar las
-        cookies no necesarias. Si rechazas, no se activarán las cookies de
-        publicidad personalizada de AdSense. Puedes cambiar de opinión
-        eliminando los datos de este sitio en la configuración de tu navegador
-        para que el banner vuelva a mostrarse.
+        Al entrar en el sitio veras un banner. Puedes aceptar o rechazar las
+        cookies opcionales. Si rechazas, Google Analytics no se carga. Para
+        volver a elegir, borra los datos locales de este sitio en la configuracion
+        de tu navegador.
       </p>
       <h2 className="pt-2 text-base font-semibold text-zinc-900 dark:text-zinc-100">
         Cómo desactivar cookies
