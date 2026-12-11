@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { posts } from "@/data/posts";
+import { formatDateEs } from "@/data/formatDate";
 
 function renderInlineLinks(paragraph: string) {
   return paragraph.split(/(\[[^\]]+\]\(\/[^)]+\))/g).map((part, index) => {
@@ -76,7 +77,7 @@ export default async function BlogPostPage({
               {post.category}
             </span>
             <span>{post.readingTime}</span>
-            <time dateTime={post.publishedAt}>Actualizado {post.publishedAt}</time>
+            <time dateTime={post.publishedAt}>Actualizado {formatDateEs(post.publishedAt)}</time>
           </div>
 
           <h1 className="mt-5 text-3xl font-black tracking-tight text-zinc-900 dark:text-zinc-50">

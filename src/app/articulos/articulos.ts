@@ -16,7 +16,7 @@ export const articulos: Articulo[] = [
     description:
       "Aprende qué se descuenta del salario bruto y cómo estimar el dinero que recibirás cada mes.",
     category: "Nóminas",
-    updatedAt: "3 de septiembre de 2026",
+    updatedAt: "2026-09-03",
     readTime: "5 min de lectura",
     paragraphs: [
       "El salario bruto es la cantidad pactada antes de aplicar deducciones. Para estimar el sueldo neto hay que restar las cotizaciones de la Seguridad Social y la retención a cuenta del IRPF.",
@@ -35,7 +35,7 @@ export const articulos: Articulo[] = [
     description:
       "Descubre cómo cambia tu nómina mensual cuando cobras en 12 o 14 pagas.",
     category: "Nóminas",
-    updatedAt: "3 de septiembre de 2026",
+    updatedAt: "2026-09-03",
     readTime: "4 min de lectura",
     paragraphs: [
       "El número de pagas cambia la forma en la que se distribuye el salario anual. Cobrar en 14 pagas suele incluir dos pagas extraordinarias, mientras que en 12 pagas esas cantidades se prorratean durante el año.",
@@ -53,7 +53,7 @@ export const articulos: Articulo[] = [
     description:
       "Una explicación sencilla sobre la retención del IRPF, sus variables y su efecto en el sueldo neto.",
     category: "Finanzas personales",
-    updatedAt: "3 de septiembre de 2026",
+    updatedAt: "2026-09-03",
     readTime: "6 min de lectura",
     paragraphs: [
       "El IRPF es un impuesto sobre la renta. En la nómina, la empresa aplica una retención como pago anticipado del impuesto que se regulariza en la declaración de la renta.",

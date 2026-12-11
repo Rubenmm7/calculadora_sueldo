@@ -110,7 +110,7 @@ export default function Calculadora() {
   const obtenerContenidoExportacion = () => {
     const region = REGIONES[comunidad];
     return `ESTIMACION DE SUELDO BRUTO A NETO
-Fecha: ${new Date().toLocaleDateString("es-ES")}
+Fecha: ${new Date().toLocaleDateString("es-ES").replaceAll("/", "-")}
 Territorio fiscal: ${region.label}
 Pagas: ${pagas}
 

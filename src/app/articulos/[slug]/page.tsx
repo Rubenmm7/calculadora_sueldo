@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articulos } from "../articulos";
+import { formatDateEs } from "@/data/formatDate";
 
 export function generateStaticParams() {
   return articulos.map((articulo) => ({ slug: articulo.slug }));
@@ -57,7 +58,7 @@ export default async function ArticuloPage({
           <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-zinc-500 dark:text-zinc-400">
             <span>{articulo.category}</span>
             <span>{articulo.readTime}</span>
-            <time dateTime="2026-09-03">Actualizado el {articulo.updatedAt}</time>
+            <time dateTime={articulo.updatedAt}>Actualizado el {formatDateEs(articulo.updatedAt)}</time>
           </div>
           <h1 className="mt-5 text-3xl font-black tracking-tight text-zinc-900 dark:text-zinc-50 md:text-5xl">
             {articulo.title}

@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from "next";
 import Link from "next/link";
+import { formatDateEs } from "@/data/formatDate";
 import Calculadora from "@/components/Calculadora";
 import { posts } from "@/data/posts";
 
@@ -136,7 +137,7 @@ export default function Home() {
                   <p className="mt-3 flex-1 text-sm leading-6 text-zinc-700 dark:text-zinc-300">{post.excerpt}</p>
 
                   <div className="mt-5 flex items-center justify-between text-xs text-zinc-700 dark:text-zinc-300">
-                    <time dateTime={post.publishedAt}>Actualizado {post.publishedAt}</time>
+                    <time dateTime={post.publishedAt}>Actualizado {formatDateEs(post.publishedAt)}</time>
                     <Link
                       href={`/blog/${post.slug}`}
                       className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center font-semibold text-emerald-700 no-underline transition-colors duration-200 hover:text-emerald-800 dark:text-emerald-300 dark:hover:text-emerald-400"

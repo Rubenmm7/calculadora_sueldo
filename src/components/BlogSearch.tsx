@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Search } from "lucide-react";
 import type { Post } from "@/data/posts";
+import { formatDateEs } from "@/data/formatDate";
 
 type SearchablePost = Pick<
   Post,
@@ -83,7 +84,7 @@ export default function BlogSearch({ posts }: { posts: SearchablePost[] }) {
               </p>
 
               <div className="mt-5 flex items-center justify-between gap-3 text-xs text-zinc-500 dark:text-zinc-400">
-                <time dateTime={post.publishedAt}>Publicado {post.publishedAt}</time>
+                <time dateTime={post.publishedAt}>Publicado {formatDateEs(post.publishedAt)}</time>
                 <Link
                   href={`/blog/${post.slug}`}
                   className="min-h-11 min-w-11 inline-flex items-center justify-center font-semibold text-emerald-800 no-underline dark:text-emerald-300"

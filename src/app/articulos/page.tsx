@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { articulos } from "./articulos";
+import { formatDateEs } from "@/data/formatDate";
 
 export const metadata: Metadata = {
   title: "Guías de Sueldo Neto, Nóminas e IRPF",
@@ -59,7 +60,7 @@ export default function ArticulosPage() {
                 {articulo.description}
               </p>
               <p className="mt-5 text-xs text-zinc-500 dark:text-zinc-400">
-                Actualizado el {articulo.updatedAt}
+                Actualizado el {formatDateEs(articulo.updatedAt)}
               </p>
             </article>
           ))}
